@@ -1,0 +1,46 @@
+[
+  {
+    "command": "move_up",
+    "key": "w"
+  },
+  {
+    "command": "move_down",
+    "key": "s"
+  },
+  {
+    "command": "move_left",
+    "key": "a"
+  },
+  {
+    "command": "move_right",
+    "key": "d"
+  },
+  {
+    "command": "wait",
+    "key": "e"
+  },
+  {
+    "command": "use_skill",
+    "key": "r"
+  },
+  {
+    "command": "use_item",
+    "key": "i"
+  },
+  {
+    "command": "switch_view",
+    "key": "v"
+  },
+  {
+    "command": "save",
+    "key": "k"
+  },
+  {
+    "command": "load",
+    "key": "l"
+  },
+  {
+    "command": "quit",
+    "key": "q"
+  }
+]
