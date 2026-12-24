@@ -1,0 +1,19 @@
+{
+  "standard": {
+    "player": { "symbol": "@", "color": "green" },
+    "enemy": { "symbol": "E", "color": "red" },
+    "friend": { "symbol": "F", "color": "cyan" },
+    "wall": { "symbol": "#", "color": "white" },
+    "floor": { "symbol": ".", "color": "" },
+    "status_cell": { "symbol": "*", "color": "yellow" }
+  },
+  "enemies": {
+    "enemy": { "symbol": "!", "color": "red" }
+  },
+  "walls": {
+    "wall": { "symbol": "#", "color": "blue" }
+  },
+  "status_cells": {
+    "status_cell": { "symbol": "?", "color": "magenta" }
+  }
+}
